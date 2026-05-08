@@ -1,0 +1,29 @@
+﻿@model IEnumerable<WebApplication2.Models.Cinema.ProdMovie>
+
+@{
+    ViewData["Title"] = "Movies & Their Producers (ViewModel)";
+}
+
+<h2>Movies & Their Producers (ViewModel)</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Movie Title</th>
+            <th>Movie Genre</th>
+            <th>Producer Name</th>
+            <th>Producer Nationality</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.mTitle</td>
+                <td>@item.mGenre</td>
+                <td>@item.pName</td>
+                <td>@item.pNat</td>
+            </tr>
+        }
+    </tbody>
+</table>

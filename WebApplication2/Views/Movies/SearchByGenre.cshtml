@@ -1,0 +1,25 @@
+﻿@model IEnumerable<WebApplication2.Models.Cinema.Movie>
+
+@{
+    ViewData["Title"] = "Search By Genre";
+}
+
+<h2>Search Results for Genre: @ViewContext.RouteData.Values["critere"]</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Title</th>
+            <th>Genre</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Title</td>
+                <td>@item.Genre</td>
+            </tr>
+        }
+    </tbody>
+</table>

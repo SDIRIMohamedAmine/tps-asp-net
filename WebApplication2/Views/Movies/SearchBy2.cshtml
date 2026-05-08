@@ -1,0 +1,36 @@
+﻿@model IEnumerable<WebApplication2.Models.Cinema.Movie>
+
+@{
+    ViewData["Title"] = "Search By Genre & Title";
+}
+
+<h2>Search By Genre & Title</h2>
+
+@using (Html.BeginForm())
+{
+    <p>
+        Genre: @Html.DropDownList("genre", ViewBag.Genres as SelectList)
+        &nbsp;
+        Title: @Html.TextBox("title")
+        &nbsp;
+        <input type="submit" value="Find" />
+    </p>
+}
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Title</th>
+            <th>Genre</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Title</td>
+                <td>@item.Genre</td>
+            </tr>
+        }
+    </tbody>
+</table>
