@@ -1,0 +1,30 @@
+﻿@model IEnumerable<RestoManager_X.Models.RestosModel.Restaurant>
+
+<h2>Liste des avis par restaurant</h2>
+
+@foreach (var resto in Model)
+{
+    <div class="card mb-3">
+        <div class="card-header bg-primary text-white">
+            <strong>@resto.NomResto</strong> (@resto.Specialite)
+        </div>
+        <div class="card-body">
+            @if (resto.LesAvis != null && resto.LesAvis.Any())
+            {
+                <ul>
+                    @foreach (var avis in resto.LesAvis)
+                    {
+                        <li>
+                            <strong>@avis.NomPersonne</strong> : @avis.Note/5
+                            <p><i>"@avis.Commentaire"</i></p>
+                        </li>
+                    }
+                </ul>
+            }
+            else
+            {
+                <p class="text-muted">Aucun avis pour ce restaurant.</p>
+            }
+        </div>
+    </div>
+}

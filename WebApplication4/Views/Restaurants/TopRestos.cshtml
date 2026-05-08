@@ -1,0 +1,36 @@
+﻿@model IEnumerable<RestoManager_X.Models.RestosModel.Restaurant>
+
+<h2 class="text-success">Nos Meilleurs Restaurants (Moyenne ≥ 3.5)</h2>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Nom</th>
+            <th>Spécialité</th>
+            <th>Ville</th>
+            <th>Moyenne</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.NomResto</td>
+                <td>@item.Specialite</td>
+                <td>@item.Ville</td>
+                <td>
+                    @if (item.LesAvis != null && item.LesAvis.Any())
+                    {
+                        <span class="badge bg-success">
+                            @item.LesAvis.Average(a => a.Note).ToString("0.0") / 5
+                        </span>
+                    }
+                    else
+                    {
+                        <span class="text-muted">Pas d'avis</span>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
