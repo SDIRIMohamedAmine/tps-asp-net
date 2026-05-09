@@ -1,0 +1,411 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B93A809D-4487-EE88-7CF4-760202F5EF2B}|SchoolAPI\\SchoolAPI.csproj|c:\\users\\dell\\source\\repos\\schoolapi\\schoolapi\\controllers\\schoolsrepocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B93A809D-4487-EE88-7CF4-760202F5EF2B}|SchoolAPI\\SchoolAPI.csproj|solutionrelative:schoolapi\\controllers\\schoolsrepocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B93A809D-4487-EE88-7CF4-760202F5EF2B}|SchoolAPI\\SchoolAPI.csproj|c:\\users\\dell\\source\\repos\\schoolapi\\schoolapi\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B93A809D-4487-EE88-7CF4-760202F5EF2B}|SchoolAPI\\SchoolAPI.csproj|solutionrelative:schoolapi\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B93A809D-4487-EE88-7CF4-760202F5EF2B}|SchoolAPI\\SchoolAPI.csproj|c:\\users\\dell\\source\\repos\\schoolapi\\schoolapi\\schoolapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B93A809D-4487-EE88-7CF4-760202F5EF2B}|SchoolAPI\\SchoolAPI.csproj|solutionrelative:schoolapi\\schoolapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B93A809D-4487-EE88-7CF4-760202F5EF2B}|SchoolAPI\\SchoolAPI.csproj|c:\\users\\dell\\source\\repos\\schoolapi\\schoolapi\\repositories\\schoolrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B93A809D-4487-EE88-7CF4-760202F5EF2B}|SchoolAPI\\SchoolAPI.csproj|solutionrelative:schoolapi\\repositories\\schoolrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76BAF25E-26B2-1220-74B8-73DF68B0B766}|SchoolWebAppClient\\SchoolWebAppClient.csproj|c:\\users\\dell\\source\\repos\\schoolapi\\schoolwebappclient\\controllers\\schoolclientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76BAF25E-26B2-1220-74B8-73DF68B0B766}|SchoolWebAppClient\\SchoolWebAppClient.csproj|solutionrelative:schoolwebappclient\\controllers\\schoolclientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B93A809D-4487-EE88-7CF4-760202F5EF2B}|SchoolAPI\\SchoolAPI.csproj|c:\\users\\dell\\source\\repos\\schoolapi\\schoolapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B93A809D-4487-EE88-7CF4-760202F5EF2B}|SchoolAPI\\SchoolAPI.csproj|solutionrelative:schoolapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B93A809D-4487-EE88-7CF4-760202F5EF2B}|SchoolAPI\\SchoolAPI.csproj|c:\\users\\dell\\source\\repos\\schoolapi\\schoolapi\\repositories\\ischoolrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B93A809D-4487-EE88-7CF4-760202F5EF2B}|SchoolAPI\\SchoolAPI.csproj|solutionrelative:schoolapi\\repositories\\ischoolrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B93A809D-4487-EE88-7CF4-760202F5EF2B}|SchoolAPI\\SchoolAPI.csproj|c:\\users\\dell\\source\\repos\\schoolapi\\schoolapi\\dtos\\schooldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B93A809D-4487-EE88-7CF4-760202F5EF2B}|SchoolAPI\\SchoolAPI.csproj|solutionrelative:schoolapi\\dtos\\schooldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76BAF25E-26B2-1220-74B8-73DF68B0B766}|SchoolWebAppClient\\SchoolWebAppClient.csproj|c:\\users\\dell\\source\\repos\\schoolapi\\schoolwebappclient\\views\\schoolclient\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{76BAF25E-26B2-1220-74B8-73DF68B0B766}|SchoolWebAppClient\\SchoolWebAppClient.csproj|solutionrelative:schoolwebappclient\\views\\schoolclient\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76BAF25E-26B2-1220-74B8-73DF68B0B766}|SchoolWebAppClient\\SchoolWebAppClient.csproj|c:\\users\\dell\\source\\repos\\schoolapi\\schoolwebappclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76BAF25E-26B2-1220-74B8-73DF68B0B766}|SchoolWebAppClient\\SchoolWebAppClient.csproj|solutionrelative:schoolwebappclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76BAF25E-26B2-1220-74B8-73DF68B0B766}|SchoolWebAppClient\\SchoolWebAppClient.csproj|c:\\users\\dell\\source\\repos\\schoolapi\\schoolwebappclient\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{76BAF25E-26B2-1220-74B8-73DF68B0B766}|SchoolWebAppClient\\SchoolWebAppClient.csproj|solutionrelative:schoolwebappclient\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76BAF25E-26B2-1220-74B8-73DF68B0B766}|SchoolWebAppClient\\SchoolWebAppClient.csproj|c:\\users\\dell\\source\\repos\\schoolapi\\schoolwebappclient\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{76BAF25E-26B2-1220-74B8-73DF68B0B766}|SchoolWebAppClient\\SchoolWebAppClient.csproj|solutionrelative:schoolwebappclient\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B93A809D-4487-EE88-7CF4-760202F5EF2B}|SchoolAPI\\SchoolAPI.csproj|c:\\users\\dell\\source\\repos\\schoolapi\\schoolapi\\controllers\\schoolscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B93A809D-4487-EE88-7CF4-760202F5EF2B}|SchoolAPI\\SchoolAPI.csproj|solutionrelative:schoolapi\\controllers\\schoolscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B93A809D-4487-EE88-7CF4-760202F5EF2B}|SchoolAPI\\SchoolAPI.csproj|c:\\users\\dell\\source\\repos\\schoolapi\\schoolapi\\models\\school.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B93A809D-4487-EE88-7CF4-760202F5EF2B}|SchoolAPI\\SchoolAPI.csproj|solutionrelative:schoolapi\\models\\school.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B93A809D-4487-EE88-7CF4-760202F5EF2B}|SchoolAPI\\SchoolAPI.csproj|c:\\users\\dell\\source\\repos\\schoolapi\\schoolapi\\models\\schooldbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B93A809D-4487-EE88-7CF4-760202F5EF2B}|SchoolAPI\\SchoolAPI.csproj|solutionrelative:schoolapi\\models\\schooldbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolWebAppClient\\Views\\SchoolClient\\Delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SchoolWebAppClient\\Views\\SchoolClient\\Delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolWebAppClient\\Views\\SchoolClient\\Edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SchoolWebAppClient\\Views\\SchoolClient\\Edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolWebAppClient\\Views\\SchoolClient\\Create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SchoolWebAppClient\\Views\\SchoolClient\\Create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolWebAppClient\\Views\\SchoolClient\\Details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SchoolWebAppClient\\Views\\SchoolClient\\Details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolAPI\\Migrations\\20260508123339_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SchoolAPI\\Migrations\\20260508123339_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B93A809D-4487-EE88-7CF4-760202F5EF2B}|SchoolAPI\\SchoolAPI.csproj|c:\\users\\dell\\source\\repos\\schoolapi\\schoolapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B93A809D-4487-EE88-7CF4-760202F5EF2B}|SchoolAPI\\SchoolAPI.csproj|solutionrelative:schoolapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B93A809D-4487-EE88-7CF4-760202F5EF2B}|SchoolAPI\\SchoolAPI.csproj|c:\\users\\dell\\source\\repos\\schoolapi\\schoolapi\\schoolapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{B93A809D-4487-EE88-7CF4-760202F5EF2B}|SchoolAPI\\SchoolAPI.csproj|solutionrelative:schoolapi\\schoolapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76BAF25E-26B2-1220-74B8-73DF68B0B766}|SchoolWebAppClient\\SchoolWebAppClient.csproj|c:\\users\\dell\\source\\repos\\schoolapi\\schoolwebappclient\\models\\schoolclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76BAF25E-26B2-1220-74B8-73DF68B0B766}|SchoolWebAppClient\\SchoolWebAppClient.csproj|solutionrelative:schoolwebappclient\\models\\schoolclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolAPI\\Mappings\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "SchoolAPI\\Mappings\\MappingProfile.cs",
+              "ToolTip": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolAPI\\Mappings\\MappingProfile.cs",
+              "RelativeToolTip": "SchoolAPI\\Mappings\\MappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T15:13:46.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SchoolsRepoController.cs",
+              "DocumentMoniker": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolAPI\\Controllers\\SchoolsRepoController.cs",
+              "RelativeDocumentMoniker": "SchoolAPI\\Controllers\\SchoolsRepoController.cs",
+              "ToolTip": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolAPI\\Controllers\\SchoolsRepoController.cs",
+              "RelativeToolTip": "SchoolAPI\\Controllers\\SchoolsRepoController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwCwAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T14:55:26.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SchoolRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolAPI\\Repositories\\SchoolRepository.cs",
+              "RelativeDocumentMoniker": "SchoolAPI\\Repositories\\SchoolRepository.cs",
+              "ToolTip": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolAPI\\Repositories\\SchoolRepository.cs",
+              "RelativeToolTip": "SchoolAPI\\Repositories\\SchoolRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T14:46:07.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolAPI\\Program.cs",
+              "RelativeDocumentMoniker": "SchoolAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolAPI\\Program.cs",
+              "RelativeToolTip": "SchoolAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T18:55:03.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SchoolClientController.cs",
+              "DocumentMoniker": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolWebAppClient\\Controllers\\SchoolClientController.cs",
+              "RelativeDocumentMoniker": "SchoolWebAppClient\\Controllers\\SchoolClientController.cs",
+              "ToolTip": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolWebAppClient\\Controllers\\SchoolClientController.cs",
+              "RelativeToolTip": "SchoolWebAppClient\\Controllers\\SchoolClientController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T19:16:06.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SchoolAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolAPI\\SchoolAPI.csproj",
+              "RelativeDocumentMoniker": "SchoolAPI\\SchoolAPI.csproj",
+              "ToolTip": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolAPI\\SchoolAPI.csproj",
+              "RelativeToolTip": "SchoolAPI\\SchoolAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-07T19:16:30.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ISchoolRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolAPI\\Repositories\\ISchoolRepository.cs",
+              "RelativeDocumentMoniker": "SchoolAPI\\Repositories\\ISchoolRepository.cs",
+              "ToolTip": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolAPI\\Repositories\\ISchoolRepository.cs",
+              "RelativeToolTip": "SchoolAPI\\Repositories\\ISchoolRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T14:45:16.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SchoolDTO.cs",
+              "DocumentMoniker": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolAPI\\DTOs\\SchoolDTO.cs",
+              "RelativeDocumentMoniker": "SchoolAPI\\DTOs\\SchoolDTO.cs",
+              "ToolTip": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolAPI\\DTOs\\SchoolDTO.cs",
+              "RelativeToolTip": "SchoolAPI\\DTOs\\SchoolDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T14:44:26.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolWebAppClient\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "SchoolWebAppClient\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolWebAppClient\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "SchoolWebAppClient\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-08T14:15:38.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolWebAppClient\\appsettings.json",
+              "RelativeDocumentMoniker": "SchoolWebAppClient\\appsettings.json",
+              "ToolTip": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolWebAppClient\\appsettings.json",
+              "RelativeToolTip": "SchoolWebAppClient\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-08T14:15:39.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolWebAppClient\\Program.cs",
+              "RelativeDocumentMoniker": "SchoolWebAppClient\\Program.cs",
+              "ToolTip": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolWebAppClient\\Program.cs",
+              "RelativeToolTip": "SchoolWebAppClient\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T19:20:03.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolWebAppClient\\Views\\SchoolClient\\Index.cshtml",
+              "RelativeDocumentMoniker": "SchoolWebAppClient\\Views\\SchoolClient\\Index.cshtml",
+              "ToolTip": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolWebAppClient\\Views\\SchoolClient\\Index.cshtml",
+              "RelativeToolTip": "SchoolWebAppClient\\Views\\SchoolClient\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-08T13:12:14.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SchoolDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolAPI\\Models\\SchoolDbContext.cs",
+              "RelativeDocumentMoniker": "SchoolAPI\\Models\\SchoolDbContext.cs",
+              "ToolTip": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolAPI\\Models\\SchoolDbContext.cs",
+              "RelativeToolTip": "SchoolAPI\\Models\\SchoolDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T19:02:33.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "School.cs",
+              "DocumentMoniker": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolAPI\\Models\\School.cs",
+              "RelativeDocumentMoniker": "SchoolAPI\\Models\\School.cs",
+              "ToolTip": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolAPI\\Models\\School.cs",
+              "RelativeToolTip": "SchoolAPI\\Models\\School.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T19:02:15.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SchoolsController.cs",
+              "DocumentMoniker": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolAPI\\Controllers\\SchoolsController.cs",
+              "RelativeDocumentMoniker": "SchoolAPI\\Controllers\\SchoolsController.cs",
+              "ToolTip": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolAPI\\Controllers\\SchoolsController.cs",
+              "RelativeToolTip": "SchoolAPI\\Controllers\\SchoolsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T19:00:09.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolWebAppClient\\Views\\SchoolClient\\Delete.cshtml",
+              "RelativeDocumentMoniker": "SchoolWebAppClient\\Views\\SchoolClient\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolWebAppClient\\Views\\SchoolClient\\Delete.cshtml",
+              "RelativeToolTip": "SchoolWebAppClient\\Views\\SchoolClient\\Delete.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-08T12:42:26.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolWebAppClient\\Views\\SchoolClient\\Create.cshtml",
+              "RelativeDocumentMoniker": "SchoolWebAppClient\\Views\\SchoolClient\\Create.cshtml",
+              "ToolTip": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolWebAppClient\\Views\\SchoolClient\\Create.cshtml",
+              "RelativeToolTip": "SchoolWebAppClient\\Views\\SchoolClient\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-08T13:13:44.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolWebAppClient\\Views\\SchoolClient\\Edit.cshtml",
+              "RelativeDocumentMoniker": "SchoolWebAppClient\\Views\\SchoolClient\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolWebAppClient\\Views\\SchoolClient\\Edit.cshtml",
+              "RelativeToolTip": "SchoolWebAppClient\\Views\\SchoolClient\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-08T13:14:09.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolWebAppClient\\Views\\SchoolClient\\Details.cshtml",
+              "RelativeDocumentMoniker": "SchoolWebAppClient\\Views\\SchoolClient\\Details.cshtml",
+              "ToolTip": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolWebAppClient\\Views\\SchoolClient\\Details.cshtml",
+              "RelativeToolTip": "SchoolWebAppClient\\Views\\SchoolClient\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-08T13:20:41.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "SchoolAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolAPI\\appsettings.json",
+              "RelativeToolTip": "SchoolAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-07T18:54:16.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20260508123339_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolAPI\\Migrations\\20260508123339_InitialCreate.cs",
+              "RelativeDocumentMoniker": "SchoolAPI\\Migrations\\20260508123339_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolAPI\\Migrations\\20260508123339_InitialCreate.cs",
+              "RelativeToolTip": "SchoolAPI\\Migrations\\20260508123339_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T12:33:40.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SchoolAPI.http",
+              "DocumentMoniker": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolAPI\\SchoolAPI.http",
+              "RelativeDocumentMoniker": "SchoolAPI\\SchoolAPI.http",
+              "ToolTip": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolAPI\\SchoolAPI.http",
+              "RelativeToolTip": "SchoolAPI\\SchoolAPI.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-05-08T12:31:30.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "SchoolClient.cs",
+              "DocumentMoniker": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolWebAppClient\\Models\\SchoolClient.cs",
+              "RelativeDocumentMoniker": "SchoolWebAppClient\\Models\\SchoolClient.cs",
+              "ToolTip": "C:\\Users\\DeLL\\source\\repos\\SchoolAPI\\SchoolWebAppClient\\Models\\SchoolClient.cs",
+              "RelativeToolTip": "SchoolWebAppClient\\Models\\SchoolClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T19:15:01.592Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
